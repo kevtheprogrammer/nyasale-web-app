@@ -626,7 +626,7 @@ button {
       rgba(4, 49, 31, 0.83) 46%,
       rgba(5, 42, 28, 0.28) 100%
     ),
-    url("/images/home.jpeg") center center / cover no-repeat;
+    url("/images/h1.jpg") center center / cover no-repeat;
   overflow: hidden;
 }
 .hero::after {
@@ -778,7 +778,7 @@ section {
 .aboutvisual {
   position: relative;
   min-height: 440px;
-  background: url("/images/team.jpeg") center center / cover;
+  background: url("/images/h22.jpg") center center / cover;
   border-radius: 3px;
 }
 .aboutvisual::after {
@@ -937,7 +937,7 @@ section {
 }
 .roadmapimg {
   height: 420px;
-  background: url("/images/broad.jpeg") center center / cover;
+  background: url("/images/h3.jpg") center center / cover;
 }
 .roadsteps {
   display: grid;

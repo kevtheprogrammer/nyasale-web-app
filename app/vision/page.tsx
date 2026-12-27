@@ -14,8 +14,10 @@ export default function Home() {
             </p>
           </div>
           <figure className="ph">
-            <span aria-hidden="true">Photo unavailable</span
-            ><img decoding="async" src="/images/vision.jpeg"
+            <span aria-hidden="true">Photo unavailable</span>
+            <img
+              decoding="async"
+              src="/images/vision.jpeg"
               alt="A large community gathering in an African village"
               loading="lazy"
             />
@@ -59,8 +61,12 @@ export default function Home() {
         <div className="wrap">
           <h2>Strategic targets</h2>
           <div className="targets">
-            <div><strong>20 kg/day</strong>Initial production target</div>
-            <div><strong>500 kg/day</strong>Long-term target by 2030</div>
+            <div>
+              <strong>20 kg/day</strong>Initial production target
+            </div>
+            <div>
+              <strong>500 kg/day</strong>Long-term target by 2030
+            </div>
             <div>
               <strong>2,500</strong>Cooperatives in the 2030 production model
             </div>
@@ -127,7 +133,10 @@ export default function Home() {
             </ul>
           </div>
           <figure className="ph">
-            <span aria-hidden="true">Photo unavailable</span><img decoding="async" src="/images/production.jpeg"
+            <span aria-hidden="true">Photo unavailable</span>
+            <img
+              decoding="async"
+              src="/images/production.jpeg"
               alt="Two workers in helmets and vests reviewing plans"
               loading="lazy"
             />
@@ -136,9 +145,10 @@ export default function Home() {
       </section>
       <div className="photoband">
         <figure className="ph bg">
-          <span aria-hidden="true">Photo unavailable</span
-          ><img decoding="async"
-            src="/images/v1.jpeg"
+          <span aria-hidden="true">Photo unavailable</span>
+          <img
+            decoding="async"
+            src="/images/h0.jpg"
             alt="A large community gathering in an African village"
             loading="lazy"
           />
@@ -188,9 +198,11 @@ export default function Home() {
             We welcome conversations with cooperatives, investors, equipment
             suppliers, processors and development partners.
           </p>
-          <a className="btn" href="contact.html">Partner with us</a>
+          <a className="btn" href="contact.html">
+            Partner with us
+          </a>
         </div>
       </section>
     </>
-    );
+  );
 }

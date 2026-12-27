@@ -6,11 +6,19 @@ export default function Home() {
       <section className="hero" id="home">
         <div className="container ">
           <div className="hero-inner">
-            <div className="eyebrow">A shared vision for responsible mining</div>
+            <div className="eyebrow">
+              A shared vision for responsible mining
+            </div>
             <h1>
-              Building a stronger<br />mining future for<br /><span
-                // style="color: var(--gold2)"
-                >Chief Sandwe.</span>
+              Building a stronger
+              <br />
+              mining future for
+              <br />
+              <span
+              // style="color: var(--gold2)"
+              >
+                Chief Sandwe.
+              </span>
             </h1>
             <p>
               Bringing cooperatives together, supporting responsible mining
@@ -18,14 +26,23 @@ export default function Home() {
               mining industry in Chief Sandwe Chiefdom, Zambia.
             </p>
             <div className="hero-actions">
-              <a className="btn gold" href="#vision"
-                >Discover our vision <span>→</span></a
-              ><a className="btn outline" href="#contact">Explore partnerships</a>
+              <a className="btn gold" href="#vision">
+                Discover our vision <span>→</span>
+              </a>
+              <a className="btn outline" href="#contact">
+                Explore partnerships
+              </a>
             </div>
             <div className="hero-note">
-              <span><i></i> Cooperative-led development</span
-              ><span><i></i> Responsible mining</span
-              ><span><i></i> Long-term regional growth</span>
+              <span>
+                <i></i> Cooperative-led development
+              </span>
+              <span>
+                <i></i> Responsible mining
+              </span>
+              <span>
+                <i></i> Long-term regional growth
+              </span>
             </div>
           </div>
         </div>
@@ -33,16 +50,16 @@ export default function Home() {
       <div className="trust">
         <div className="container">
           <div className="trustitem">
-            <b>One coordinated association</b
-            ><small>Connecting member cooperatives and stakeholders</small>
+            <b>One coordinated association</b>
+            <small>Connecting member cooperatives and stakeholders</small>
           </div>
           <div className="trustitem">
-            <b>Responsible development</b
-            ><small>Promoting safety, compliance and environmental care</small>
+            <b>Responsible development</b>
+            <small>Promoting safety, compliance and environmental care</small>
           </div>
           <div className="trustitem">
-            <b>Modern mining ambition</b
-            ><small>Encouraging technology, exploration and investment</small>
+            <b>Modern mining ambition</b>
+            <small>Encouraging technology, exploration and investment</small>
           </div>
         </div>
       </div>
@@ -50,11 +67,11 @@ export default function Home() {
         <div className="container aboutgrid">
           <div className="aboutvisual">
             <div className="visualcaption">
-              <b>Chief Sandwe</b
-              ><small
-                >Working towards an organised and sustainable small-scale mining
-                sector.</small
-              >
+              <b>Chief Sandwe</b>
+              <small>
+                Working towards an organised and sustainable small-scale mining
+                sector.
+              </small>
             </div>
           </div>
           <div className="aboutcopy">
@@ -72,7 +89,9 @@ export default function Home() {
               engagement with relevant stakeholders.
             </p>
             <ul className="checklist">
-              <li><i>✦</i> Coordinating and supporting member cooperatives</li>
+              <li>
+                <i>✦</i> Coordinating and supporting member cooperatives
+              </li>
               <li>
                 <i>✦</i> Encouraging lawful, responsible mining operations
               </li>
@@ -89,8 +108,9 @@ export default function Home() {
       <section className="vision" id="vision">
         <div className="container">
           <div className="sectionhead">
-            <div className="kicker" 
-            // style="color: var(--gold2)"
+            <div
+              className="kicker"
+              // style="color: var(--gold2)"
             >
               Our vision 2026–2030
             </div>
@@ -202,13 +222,13 @@ export default function Home() {
           <div>
             <div className="kicker">Our approach</div>
             <h2
-              // style="
-              //   font-size: clamp(31px, 4vw, 44px);
-              //   line-height: 1.12;
-              //   letter-spacing: -0.045em;
-              //   color: var(--deep);
-              //   margin: 13px 0;
-              // "
+            // style="
+            //   font-size: clamp(31px, 4vw, 44px);
+            //   line-height: 1.12;
+            //   letter-spacing: -0.045em;
+            //   color: var(--deep);
+            //   margin: 13px 0;
+            // "
             >
               A coordinated model. A shared direction.
             </h2>
@@ -266,13 +286,17 @@ export default function Home() {
           ></div>
         </div>
       </section>
-            {/* <!-- add it here  --> */}
-       <section className="dark">
+      {/* <!-- add it here  --> */}
+      <section className="dark">
         <div className="wrap">
           <h2>Our ambition for 2030</h2>
           <div className="targets">
-            <div><strong>20 kg/day</strong>Initial production target</div>
-            <div><strong>500 kg/day</strong>Long-term target by 2030</div>
+            <div>
+              <strong>20 kg/day</strong>Initial production target
+            </div>
+            <div>
+              <strong>500 kg/day</strong>Long-term target by 2030
+            </div>
             <div>
               <strong>2,500</strong>Cooperatives in the 2030 production model
             </div>
@@ -286,9 +310,10 @@ export default function Home() {
       </section>
       <div className="photoband">
         <figure className="ph bg">
-          <span aria-hidden="true">Photo unavailable</span
-          ><img decoding="async"
-            src="./assets/images/bgg.jpeg"
+          <span aria-hidden="true">Photo unavailable</span>
+          <img
+            decoding="async"
+            src="/images/h4.jpg"
             alt="A large community gathering in an African village"
             loading="lazy"
           />
@@ -311,33 +336,32 @@ export default function Home() {
               geological confirmation, investment, equipment, processing
               capacity and effective implementation.
             </p>
-            <a className="btn" href="#contact">Discuss the strategic plan →</a>
+            <a className="btn" href="#contact">
+              Discuss the strategic plan →
+            </a>
           </div>
           <div className="metricbox">
             <div className="metric">
-              <strong>20 kg/day</strong
-              ><small
-                >Initial production target stated in the 2026–2030 strategic
-                plan</small
-              >
+              <strong>20 kg/day</strong>
+              <small>
+                Initial production target stated in the 2026–2030 strategic plan
+              </small>
             </div>
             <div className="metric">
-              <strong>500 kg/day</strong
-              ><small
-                >Long-term ambition by 2030, subject to enabling
-                conditions</small
-              >
+              <strong>500 kg/day</strong>
+              <small>
+                Long-term ambition by 2030, subject to enabling conditions
+              </small>
             </div>
             <div className="metric">
-              <strong>2,500</strong
-              ><small
-                >Cooperatives referenced in the plan's 2030 production
-                model</small
-              >
+              <strong>2,500</strong>
+              <small>
+                Cooperatives referenced in the plan's 2030 production model
+              </small>
             </div>
             <div className="metric">
-              <strong>2026–2030</strong
-              ><small>Strategic development horizon</small>
+              <strong>2026–2030</strong>
+              <small>Strategic development horizon</small>
             </div>
           </div>
         </div>
@@ -349,14 +373,17 @@ export default function Home() {
             <h2>Let's build a responsible mining future together.</h2>
             <p>
               We welcome conversations with cooperatives, investors, equipment
-              suppliers,<br />processing partners and other stakeholders.
+              suppliers,
+              <br />
+              processing partners and other stakeholders.
             </p>
           </div>
           <a
             className="btn gold"
             href="mailto:nyamasaleminerals@gmail.com?subject=Partnership%20enquiry"
-            >Start a conversation ↗</a
           >
+            Start a conversation ↗
+          </a>
         </div>
       </section>
     </>

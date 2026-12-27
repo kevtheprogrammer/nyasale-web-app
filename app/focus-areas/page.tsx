@@ -14,7 +14,7 @@ export default function Home() {
           <figure className="ph">
             <span aria-hidden="true">Photo unavailable</span
             ><img decoding="async"
-              src="/images/broad.jpeg"
+              src="/images/h4.jpg"
               alt="Two women engineers in hard hats and reflective vests"
               loading="lazy"
             />

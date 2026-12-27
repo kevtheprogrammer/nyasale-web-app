@@ -1,8 +1,6 @@
-
-
 export default function Contact() {
-    return(
-        <>
+  return (
+    <>
       <section className="pagehead">
         <div className="wrap split">
           <div>
@@ -10,8 +8,9 @@ export default function Contact() {
             <p>Talk to us about cooperative membership or partnership.</p>
           </div>
           <figure className="ph">
-            <span aria-hidden="true">Photo unavailable</span
-            ><img decoding="async"
+            <span aria-hidden="true">Photo unavailable</span>
+            <img
+              decoding="async"
               src="/images/contact.jpeg"
               alt="Three women in protective gear smiling and holding tools"
               loading="lazy"
@@ -30,9 +29,9 @@ export default function Contact() {
             </p>
             <h3>Email (to be verified)</h3>
             <p>
-              <a href="mailto:nyamasaleminerals@gmail.com"
-                >nyamasaleminerals@gmail.com</a
-              >
+              <a href="mailto:nyamasaleminerals@gmail.com">
+                nyamasaleminerals@gmail.com
+              </a>
             </p>
             <h3>Telephone</h3>
             <p>To be confirmed</p>
@@ -42,21 +41,20 @@ export default function Contact() {
             <p className="note">
               Demonstration only: this form does not send or store anything.
             </p>
-            <label for="name">Full name</label
-            ><input id="name" name="name" type="text" required /><label
-              for="email"
-              >Email</label
-            ><input id="email" name="email" type="email" required /><label
-              for="type"
-              >Enquiry type</label
-            ><select id="type">
+            <label>Full name</label>
+            <input name="name" type="text" required />
+            <label>Email</label>
+            <input id="email" name="email" type="email" required />
+            <label>Enquiry type</label>
+            <select id="type">
               <option>Cooperative membership</option>
               <option>Partnership or investment</option>
               <option>Equipment or processing</option>
-              <option>General</option></select
-            ><label for="msg">Message</label
-            ><textarea id="msg" rows="5" required></textarea
-            ><button className="btn">Check enquiry</button>
+              <option>General</option>
+            </select>
+            <label>Message</label>
+            <textarea id="msg"   required></textarea>
+            <button className="btn">Check enquiry</button>
             <p id="status" role="status"></p>
           </form>
         </div>
@@ -66,7 +64,7 @@ export default function Contact() {
           <h2>How we can help</h2>
           <div className="grid">
             <article>
-              <h3>Membership</h3>
+              <h3>Membership</h3>x``
               <p>Questions from mining cooperatives.</p>
             </article>
             <article>
@@ -90,8 +88,9 @@ export default function Contact() {
             </p>
           </div>
           <figure className="ph">
-            <span aria-hidden="true">Photo unavailable</span
-            ><img decoding="async"
+            <span aria-hidden="true">Photo unavailable</span>
+            <img
+              decoding="async"
               src="/images/c3.jpeg"
               alt="Three women in protective gear smiling and holding tools"
               loading="lazy"
@@ -100,21 +99,87 @@ export default function Contact() {
         </div>
       </section>
       <section id="board" className="tint">
-      <div className="wrap">
-        <h2>Our board</h2>
-        <p className="lead">The people who guide the Association on behalf of its member cooperatives.</p>
-        <div className="team">
-          <article className="member"><div className="avatar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z"/></svg></div><h3>Name to be confirmed</h3><p className="role">Chairperson</p><p>Chair of the Board</p></article>
-          <article className="member"><div className="avatar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z"/></svg></div><h3>Name to be confirmed</h3><p className="role">Vice Chairperson</p><p>Deputy Chair</p></article>
-          <article className="member"><div className="avatar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z"/></svg></div><h3>Name to be confirmed</h3><p className="role">Secretary</p><p>Board Secretary</p></article>
-          <article className="member"><div className="avatar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z"/></svg></div><h3>Name to be confirmed</h3><p className="role">Treasurer</p><p>Finance and accountability</p></article>
-          <article className="member"><div className="avatar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z"/></svg></div><h3>Name to be confirmed</h3><p className="role">Board Member</p><p>Cooperative representative</p></article>
-          <article className="member"><div className="avatar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z"/></svg></div><h3>Name to be confirmed</h3><p className="role">Board Member</p><p>Community representative</p></article>
+        <div className="wrap">
+          <h2>Our board</h2>
+          <p className="lead">
+            The people who guide the Association on behalf of its member
+            cooperatives.
+          </p>
+          <div className="team">
+            <article className="member">
+              <div className="avatar">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <circle cx="12" cy="8" r="4.2" />
+                  <path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z" />
+                </svg>
+              </div>
+              <h3>Name to be confirmed</h3>
+              <p className="role">Chairperson</p>
+              <p>Chair of the Board</p>
+            </article>
+            <article className="member">
+              <div className="avatar">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <circle cx="12" cy="8" r="4.2" />
+                  <path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z" />
+                </svg>
+              </div>
+              <h3>Name to be confirmed</h3>
+              <p className="role">Vice Chairperson</p>
+              <p>Deputy Chair</p>
+            </article>
+            <article className="member">
+              <div className="avatar">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <circle cx="12" cy="8" r="4.2" />
+                  <path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z" />
+                </svg>
+              </div>
+              <h3>Name to be confirmed</h3>
+              <p className="role">Secretary</p>
+              <p>Board Secretary</p>
+            </article>
+            <article className="member">
+              <div className="avatar">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <circle cx="12" cy="8" r="4.2" />
+                  <path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z" />
+                </svg>
+              </div>
+              <h3>Name to be confirmed</h3>
+              <p className="role">Treasurer</p>
+              <p>Finance and accountability</p>
+            </article>
+            <article className="member">
+              <div className="avatar">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <circle cx="12" cy="8" r="4.2" />
+                  <path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z" />
+                </svg>
+              </div>
+              <h3>Name to be confirmed</h3>
+              <p className="role">Board Member</p>
+              <p>Cooperative representative</p>
+            </article>
+            <article className="member">
+              <div className="avatar">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <circle cx="12" cy="8" r="4.2" />
+                  <path d="M3.5 21c0-4.6 3.8-7.4 8.5-7.4s8.5 2.8 8.5 7.4z" />
+                </svg>
+              </div>
+              <h3>Name to be confirmed</h3>
+              <p className="role">Board Member</p>
+              <p>Community representative</p>
+            </article>
+          </div>
+          <p className="note">
+            Board names, photographs and roles will be added once the
+            Association has confirmed and approved them.
+          </p>
         </div>
-        <p className="note">Board names, photographs and roles will be added once the Association has confirmed and approved them.</p>
-      </div>
-    </section>
-    <section className="">
+      </section>
+      <section className="">
         <div className="wrap">
           <h2>Common questions</h2>
           <details>
@@ -128,5 +193,5 @@ export default function Contact() {
         </div>
       </section>
     </>
-    )
+  );
 }

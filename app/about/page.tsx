@@ -15,7 +15,7 @@ export default function Home() {
           <figure className="ph">
             <span aria-hidden="true">Photo unavailable</span
             ><img decoding="async"
-              src="/images/about.jpg"
+              src="/images/h.jpg"
               alt="Three women in protective gear smiling and holding tools"
               loading="lazy"
             />
@@ -42,7 +42,7 @@ export default function Home() {
           <figure className="ph">
             <span aria-hidden="true">Photo unavailable</span
             ><img decoding="async"
-              src="/images/ab.jpg"
+              src="/images/a11.jpg"
               alt="Community members meeting under a tree"
               loading="lazy"
             />
@@ -129,9 +129,8 @@ export default function Home() {
             </p>
           </div>
           <figure className="ph">
-            <span aria-hidden="true">Photo unavailable</span
-            ><img decoding="async"
-              src="https://scontent.flun3-1.fna.fbcdn.net/v/t39.30808-6/802459125_1401902408795123_6334296903099294176_n.jpg?stp=dst-jpg_tt6&cstp=mx1927x1080&ctp=s1927x1080&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFsRq8WvTDRtwlD4tjQ44pCIfbJ_ndNzcoh9sn-d03NyruaG7MpPLeFcIuZq_fzVs3cq-HNbwZewKGeIlM39kJW&_nc_ohc=K7e0w691xD0Q7kNvwFdesZC&_nc_oc=AdpEshW_f804Qy5ZHRSAmuKjSULGyv7K79fTZhWGxgNvP4aRC53O9E_07D9IAmG8KXE&_nc_zt=23&_nc_ht=scontent.flun3-1.fna&_nc_gid=MTuBBqM2UTy66NTQMdk2jA&_nc_ss=7a3a8&oh=00_AQVXl4vIj6UVTsjOLOIiTtAlLhWXWQdKogKYoGx1APHLrQ&oe=6B26E326"
+            <span aria-hidden="true">Photo unavailable</span><img decoding="async"
+              src="/images/sandwe.jpg"
               alt="A large community gathering in an African village"
               loading="lazy"
             />
@@ -176,7 +175,7 @@ export default function Home() {
             <figure className="ph">
               <span aria-hidden="true">Photo unavailable</span
               ><img decoding="async"
-                src="/images/ab4.jpeg"
+                src="/images/h222.jpg"
                 alt="Two workers in helmets and vests reviewing plans"
                 loading="lazy"
               />
@@ -184,7 +183,7 @@ export default function Home() {
             <figure className="ph">
               <span aria-hidden="true">Photo unavailable</span
               ><img decoding="async"
-                src="/images/mining.jpeg"
+                src="/images/h22.jpg"
                 alt="Two women engineers in hard hats and reflective vests"
                 loading="lazy"
               />

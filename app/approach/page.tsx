@@ -1,8 +1,6 @@
-
-
-export default function Approach(){
-    return(
-        <>
+export default function Approach() {
+  return (
+    <>
       <section className="pagehead">
         <div className="wrap split">
           <div>
@@ -10,9 +8,10 @@ export default function Approach(){
             <p>A coordinated model with a shared direction.</p>
           </div>
           <figure className="ph">
-            <span aria-hidden="true">Photo unavailable</span
-            ><img decoding="async"
-              src="https://images.pexels.com/photos/17797264/pexels-photo-17797264.jpeg?auto=compress&cs=tinysrgb&w=1400"
+            <span aria-hidden="true">Photo unavailable</span>
+            <img
+              decoding="async"
+              src="/images/a1.jpg"
               alt="Two workers in helmets and vests reviewing plans"
               loading="lazy"
             />
@@ -83,8 +82,9 @@ export default function Approach(){
             </p>
           </div>
           <figure className="ph">
-            <span aria-hidden="true">Photo unavailable</span
-            ><img decoding="async"
+            <span aria-hidden="true">Photo unavailable</span>
+            <img
+              decoding="async"
               src="https://images.pexels.com/photos/33749805/pexels-photo-33749805.jpeg?auto=compress&cs=tinysrgb&w=1400"
               alt="Local people sitting together in an African village"
               loading="lazy"
@@ -117,23 +117,30 @@ export default function Approach(){
         <div className="wrap">
           <h2>Is your cooperative ready?</h2>
           <div id="check">
-            <label className="tick"
-              ><input type="checkbox" /> Our cooperative is registered</label
-            ><label className="tick"
-              ><input type="checkbox" /> We have elected leaders and written
-              rules</label
-            ><label className="tick"
-              ><input type="checkbox" /> We keep a member register</label
-            ><label className="tick"
-              ><input type="checkbox" /> We hold, or have applied for, the
-              required mining licence</label
-            ><label className="tick"
-              ><input type="checkbox" /> Our workers have protective
-              equipment</label
-            ><label className="tick"
-              ><input type="checkbox" /> We record our production</label
-            ><progress max="6" value="0"></progress>
-            <p id="score" role="status">0 of 6 in place</p>
+            <label className="tick">
+              <input type="checkbox" /> Our cooperative is registered
+            </label>
+            <label className="tick">
+              <input type="checkbox" /> We have elected leaders and written
+              rules
+            </label>
+            <label className="tick">
+              <input type="checkbox" /> We keep a member register
+            </label>
+            <label className="tick">
+              <input type="checkbox" /> We hold, or have applied for, the
+              required mining licence
+            </label>
+            <label className="tick">
+              <input type="checkbox" /> Our workers have protective equipment
+            </label>
+            <label className="tick">
+              <input type="checkbox" /> We record our production
+            </label>
+            <progress max="6" value="0"></progress>
+            <p id="score" role="status">
+              0 of 6 in place
+            </p>
           </div>
           <p className="note">
             A self-check for discussion only. It is not an approval, a licence
@@ -146,24 +153,27 @@ export default function Approach(){
           <h2>Engagement in practice</h2>
           <div className="gallery tilted">
             <figure className="ph">
-              <span aria-hidden="true">Photo unavailable</span
-              ><img decoding="async"
+              <span aria-hidden="true">Photo unavailable</span>
+              <img
+                decoding="async"
                 src="https://images.pexels.com/photos/27471164/pexels-photo-27471164.jpeg?auto=compress&cs=tinysrgb&w=1400"
                 alt="Community members meeting under a tree"
                 loading="lazy"
               />
             </figure>
             <figure className="ph">
-              <span aria-hidden="true">Photo unavailable</span
-              ><img decoding="async"
+              <span aria-hidden="true">Photo unavailable</span>
+              <img
+                decoding="async"
                 src="/images/ab2.jpg"
                 alt="People seated at a village community meeting"
                 loading="lazy"
               />
             </figure>
             <figure className="ph">
-              <span aria-hidden="true">Photo unavailable</span
-              ><img decoding="async"
+              <span aria-hidden="true">Photo unavailable</span>
+              <img
+                decoding="async"
                 src="/images/ab3.jpg"
                 alt="Two workers in helmets and vests reviewing plans"
                 loading="lazy"
@@ -201,9 +211,11 @@ export default function Approach(){
             We welcome conversations with cooperatives, investors, equipment
             suppliers, processors and development partners.
           </p>
-          <a className="btn" href="contact.html">Partner with us</a>
+          <a className="btn" href="contact.html">
+            Partner with us
+          </a>
         </div>
       </section>
     </>
-    )
-} 
+  );
+}
