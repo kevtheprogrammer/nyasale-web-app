@@ -1,3 +1,5 @@
+import ContactForm from "./contact-form";
+
 export default function Contact() {
   return (
     <>
@@ -11,7 +13,7 @@ export default function Contact() {
             <span aria-hidden="true">Photo unavailable</span>
             <img
               decoding="async"
-              src="/images/contact.jpeg"
+              src="/images/c.jpg"
               alt="Three women in protective gear smiling and holding tools"
               loading="lazy"
             />
@@ -36,27 +38,7 @@ export default function Contact() {
             <h3>Telephone</h3>
             <p>To be confirmed</p>
           </div>
-          <form id="enquiry">
-            <h2>Send an enquiry</h2>
-            <p className="note">
-              Demonstration only: this form does not send or store anything.
-            </p>
-            <label>Full name</label>
-            <input name="name" type="text" required />
-            <label>Email</label>
-            <input id="email" name="email" type="email" required />
-            <label>Enquiry type</label>
-            <select id="type">
-              <option>Cooperative membership</option>
-              <option>Partnership or investment</option>
-              <option>Equipment or processing</option>
-              <option>General</option>
-            </select>
-            <label>Message</label>
-            <textarea id="msg"   required></textarea>
-            <button className="btn">Check enquiry</button>
-            <p id="status" role="status"></p>
-          </form>
+          <ContactForm />
         </div>
       </section>
       <section className="tint">
@@ -64,7 +46,7 @@ export default function Contact() {
           <h2>How we can help</h2>
           <div className="grid">
             <article>
-              <h3>Membership</h3>x``
+              <h3>Membership</h3>
               <p>Questions from mining cooperatives.</p>
             </article>
             <article>
@@ -91,7 +73,7 @@ export default function Contact() {
             <span aria-hidden="true">Photo unavailable</span>
             <img
               decoding="async"
-              src="/images/c3.jpeg"
+              src="/images/h2.jpg"
               alt="Three women in protective gear smiling and holding tools"
               loading="lazy"
             />

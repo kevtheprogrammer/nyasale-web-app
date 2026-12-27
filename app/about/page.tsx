@@ -130,7 +130,7 @@ export default function Home() {
           </div>
           <figure className="ph">
             <span aria-hidden="true">Photo unavailable</span><img decoding="async"
-              src="/images/sandwe.jpg"
+              src="/images/a1.jpg"
               alt="A large community gathering in an African village"
               loading="lazy"
             />
@@ -183,7 +183,7 @@ export default function Home() {
             <figure className="ph">
               <span aria-hidden="true">Photo unavailable</span
               ><img decoding="async"
-                src="/images/h22.jpg"
+                src="/images/h33.jpg"
                 alt="Two women engineers in hard hats and reflective vests"
                 loading="lazy"
               />
@@ -201,7 +201,7 @@ export default function Home() {
             We welcome conversations with cooperatives, investors, equipment
             suppliers, processors and development partners.
           </p>
-          <a className="btn" href="contact.html">Partner with us</a>
+          {/* <a className="btn" href="contact.html">Partner with us</a> */}
         </div>
       </section>
     </>

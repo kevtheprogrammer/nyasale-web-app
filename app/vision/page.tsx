@@ -198,9 +198,9 @@ export default function Home() {
             We welcome conversations with cooperatives, investors, equipment
             suppliers, processors and development partners.
           </p>
-          <a className="btn" href="contact.html">
+          {/* <a className="btn" href="contact.html">
             Partner with us
-          </a>
+          </a> */}
         </div>
       </section>
     </>

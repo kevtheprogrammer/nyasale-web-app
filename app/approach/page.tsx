@@ -11,7 +11,7 @@ export default function Approach() {
             <span aria-hidden="true">Photo unavailable</span>
             <img
               decoding="async"
-              src="/images/a1.jpg"
+              src="/images/ap.jpg"
               alt="Two workers in helmets and vests reviewing plans"
               loading="lazy"
             />
@@ -156,7 +156,7 @@ export default function Approach() {
               <span aria-hidden="true">Photo unavailable</span>
               <img
                 decoding="async"
-                src="https://images.pexels.com/photos/27471164/pexels-photo-27471164.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                src="/images/h0.jpg"
                 alt="Community members meeting under a tree"
                 loading="lazy"
               />
@@ -165,7 +165,7 @@ export default function Approach() {
               <span aria-hidden="true">Photo unavailable</span>
               <img
                 decoding="async"
-                src="/images/ab2.jpg"
+                src="/images/h.jpg"
                 alt="People seated at a village community meeting"
                 loading="lazy"
               />
@@ -174,14 +174,14 @@ export default function Approach() {
               <span aria-hidden="true">Photo unavailable</span>
               <img
                 decoding="async"
-                src="/images/ab3.jpg"
+                src="/images/ap.jpg"
                 alt="Two workers in helmets and vests reviewing plans"
                 loading="lazy"
               />
             </figure>
           </div>
           <p className="small">
-            Illustrative stock photography, not Association members or sites.
+             Association members or sites.
           </p>
         </div>
       </section>
@@ -211,9 +211,9 @@ export default function Approach() {
             We welcome conversations with cooperatives, investors, equipment
             suppliers, processors and development partners.
           </p>
-          <a className="btn" href="contact.html">
+          {/* <a className="btn" href="contact.html">
             Partner with us
-          </a>
+          </a> */}
         </div>
       </section>
     </>
