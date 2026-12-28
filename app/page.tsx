@@ -67,10 +67,10 @@ export default function Home() {
         <div className="container aboutgrid">
           <div className="aboutvisual">
             <div className="visualcaption">
-              <b>Chief Sandwe</b>
+              <b>Training in Chipata</b>
               <small>
-                Working towards an organised and sustainable small-scale mining
-                sector.
+                Our stake holders completing training in chipata with the help
+                from the ministry of mines.
               </small>
             </div>
           </div>
@@ -153,7 +153,31 @@ export default function Home() {
           </div>
         </div>
       </section>
-
+      {/* chief */}
+      <section id="about">
+        <div className="container aboutgrid">
+          <div className="aboutcopy">
+            <div className="kicker">Rooted in </div>
+            <h2>Chief Sandwe Chiefdom.</h2>
+            <blockquote className="text-xl font-medium leading-relaxed tracking-wide md:text-3xl">
+              With profound respect and sincere gratitude, we extend our
+              heartfelt appreciation to His Royal Highness Chief Sandwe for his
+              leadership, guidance, encouragement and support towards the
+              development of responsible artisanal and small-scale mining in
+              Chief Sandwe Chiefdom.
+            </blockquote>
+            <p className="mt-6 text-lg font-semibold tracking-wide text-[#d4af37]">
+              — President Charles Banda
+            </p>
+          </div>
+          <div className="aboutvisual1">
+            <div className="visualcaption">
+              <b>Chief Sandwe</b>
+              <small>His Royal highness Chief Sandwe and his wife.</small>
+            </div>
+          </div>
+        </div>
+      </section>
       <section className="pillars" id="pillars">
         <div className="container">
           <div className="sectionhead">

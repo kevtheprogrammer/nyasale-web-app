@@ -781,7 +781,13 @@ section {
   background: url("/images/h22.jpg") center center / cover;
   border-radius: 3px;
 }
-.aboutvisual::after {
+.aboutvisual1 {
+  position: relative;
+  min-height: 440px;
+  background: url("/images/chief.jpg") top center / cover;
+  border-radius: 3px;
+}
+.aboutvisual::after, .aboutvisual1::after {
   content: "";
   position: absolute;
   inset: 18px;
@@ -1160,10 +1166,11 @@ footer {
     grid-template-columns: 1fr;
     gap: 28px;
   }
-  .aboutvisual {
+  .aboutvisual .aboutvisual1 {
     min-height: 310px;
     order: 2;
   }
+ 
   .visiongrid {
     grid-template-columns: 1fr;
   }
