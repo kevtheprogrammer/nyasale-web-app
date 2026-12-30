@@ -1,10 +1,7 @@
- 
-
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { usePathname } from "next/dist/client/components/navigation";
- 
+
 import Header from "./header";
 
 const geistSans = Geist({
@@ -20,20 +17,10 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Nyasale",
   description: "Nyasale Minerals Association",
+  
 };
 
-const navLinks = [
-  { name: "Home", href: "/" },
-  { name: "About Us", href: "/about" },
-  { name: "Our Vision", href: "/vision" },
-  { name: "Focus Areas", href: "/focus-areas" },
-  { name: "Our Approach", href: "/approach" },
-  { name: "Contact Us", href: "/contact" },
-];
-
 export default function RootLayout({ children }: LayoutProps<"/">) {
- 
-
   return (
     <html
       lang="en"

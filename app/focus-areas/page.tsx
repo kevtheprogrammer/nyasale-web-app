@@ -1,3 +1,10 @@
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Focus Areas| Nyasale",
+  description: "Nyasale Minerals Association",
+  
+};
 
 export default function Home() {
   return (

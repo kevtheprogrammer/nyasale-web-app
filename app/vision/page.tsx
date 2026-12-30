@@ -1,4 +1,11 @@
+import { Metadata } from "next";
 import Image from "next/image";
+
+export const metadata: Metadata = {
+  title: "Vision| Nyasale",
+  description: "Nyasale Minerals Association",
+  
+};
 
 export default function Home() {
   return (
